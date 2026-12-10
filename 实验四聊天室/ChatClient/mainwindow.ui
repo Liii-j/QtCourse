@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>560</width><height>620</height></rect>
+  </property>
+  <property name="windowTitle"><string>多线程聊天室 - 客户端</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QGroupBox" name="grpConnect">
+      <property name="title"><string>连接设置</string></property>
+      <layout class="QFormLayout" name="formLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="lblHost">
+         <property name="text"><string>服务器地址：</string></property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="editHost">
+         <property name="text"><string>127.0.0.1</string></property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="lblPort">
+         <property name="text"><string>端口：</string></property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QSpinBox" name="spinPort">
+         <property name="minimum"><number>1024</number></property>
+         <property name="maximum"><number>65535</number></property>
+         <property name="value"><number>8888</number></property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="lblName">
+         <property name="text"><string>昵称：</string></property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <widget class="QLineEdit" name="editName">
+         <property name="placeholderText"><string>请输入昵称</string></property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QPushButton" name="btnConnect">
+         <property name="text"><string>连接服务器</string></property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="labelStatus">
+      <property name="text"><string>状态：未连接</string></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPlainTextEdit" name="txtChat">
+      <property name="readOnly"><bool>true</bool></property>
+      <property name="placeholderText"><string>聊天记录...</string></property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="sendLayout">
+      <item>
+       <widget class="QComboBox" name="comboTarget">
+        <property name="minimumWidth"><number>110</number></property>
+        <item><property name="text"><string>所有人</string></property></item>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="editMessage">
+        <property name="placeholderText"><string>输入消息，回车发送</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnSend">
+        <property name="text"><string>发送</string></property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="lblUsers">
+      <property name="text"><string>在线用户：</string></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QListWidget" name="listUsers">
+      <property name="maximumSize"><size><width>16777215</width><height>140</height></size></property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
